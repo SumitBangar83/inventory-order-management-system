@@ -1,0 +1,58 @@
+# =========================
+# Environment Files
+# =========================
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# =========================
+# Python
+# =========================
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Node.js
+# =========================
+node_modules/
+
+# =========================
+# Build Files
+# =========================
+dist/
+build/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python Cache
+# =========================
+backend/app/__pycache__/
+backend/app/models/__pycache__/
+backend/app/schemas/__pycache__/
+backend/app/api/__pycache__/
+
+# =========================
+# Frontend Cache
+# =========================
+frontend/.vite/
